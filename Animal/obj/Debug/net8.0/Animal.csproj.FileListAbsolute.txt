@@ -1,0 +1,14 @@
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\bin\Debug\net8.0\Animal.exe
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\bin\Debug\net8.0\Animal.deps.json
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\bin\Debug\net8.0\Animal.runtimeconfig.json
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\bin\Debug\net8.0\Animal.dll
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\bin\Debug\net8.0\Animal.pdb
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\Animal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\Animal.AssemblyInfoInputs.cache
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\Animal.AssemblyInfo.cs
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\Animal.csproj.CoreCompileInputs.cache
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\Animal.dll
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\refint\Animal.dll
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\Animal.pdb
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\Animal.genruntimeconfig.cache
+C:\Users\Аэлина\Desktop\AcademyTop\c#\Animal\Animal\obj\Debug\net8.0\ref\Animal.dll
